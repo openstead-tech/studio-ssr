@@ -162,3 +162,7 @@ export async function loader({ context }: Route.LoaderArgs) {
 See also the [React Router creating-a-client examples](https://supabase.com/docs/guides/auth/server-side/creating-a-client)
 in the official SSR guides for `loader` / `action` patterns when you are not
 using middleware.
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
